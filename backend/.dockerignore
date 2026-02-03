@@ -1,0 +1,10 @@
+node_modules
+coverage
+logs
+tmp
+.git
+.gitignore
+Dockerfile
+.dockerignore
+npm-debug.log
+.env
